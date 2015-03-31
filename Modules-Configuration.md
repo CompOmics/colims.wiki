@@ -1,4 +1,6 @@
-# Introduction
+# Modules Configuration
+
+## Introduction
 
 Colims x.y.z can be downloaded from the [Downloads](https://github.com/compomics/colims/#downloads) section on the home page. The zipped archive contains 3 folders:
   * `colims-client-x.y.z`: the graphical user interface module
@@ -7,7 +9,7 @@ Colims x.y.z can be downloaded from the [Downloads](https://github.com/compomics
 
 ----
 
-## Client module
+### Client module
 
 The client module contains the graphical user interface (GUI). A user can run it on his local machine to
   * manage metadata of projects, experiments, samples, runs, users, instruments, materials, protocols...
@@ -16,7 +18,7 @@ The client module contains the graphical user interface (GUI). A user can run it
 
 Multiple clients can be active simultaneously.  
 
-## Configuration
+### Configuration
 
 Before running the colims client module for the first time, some database related properties - located in the `colims-client.properties` file in the *config* folder - need to be modified if necessary.
 ```
@@ -35,7 +37,7 @@ distributed.jmx.service.url = service:jmx:rmi:///jndi/rmi://localhost:1099/jmxrm
 ```
 Adjust these URLs if necessary.
 
-## Running
+### Running
 
 Run the colims client by double clicking the *.jar* file in the *colims-client-x.y.z* folder. First, the client module needs to connect to the database. The default database url and username values are retrieved from the `colims-client.properties` file, while the database password is not stored for security reasons. Once the connection to the database has been established, a loading screen is shown. Next, the user needs to provide application level log in credentials. The default admin user credentials are
   * name: admin
@@ -43,7 +45,7 @@ Run the colims client by double clicking the *.jar* file in the *colims-client-x
 
 It is highly recommended to change the default admin password once the admin user is logged in. This can be done in the admin section.
 
-### Admin section
+#### Admin section
 
 If a user belongs to the admin group, the admin management menu is visible. It has four sub menus
   1. users: manage users and associated groups, roles and permissions
@@ -61,19 +63,19 @@ A user can be linked to groups, a group to roles and roles to permissions. Colim
 
 A warning dialog will pop up if the user doesn't have the right permissions for a specific action (e.g. create a project).
 
-### Projects management
+#### Projects management
 
 In this panel, projects, experiments, samples and related entities can be added, updated and deleted. A new storage task can be set up by selecting a sample and clicking on the _add run_ button. For the moment, [PeptideShaker](http://peptide-shaker.googlecode.com/) *.cps* files and [MaxQuant](http://www.maxquant.org/) experiments can be stored. A warning message is shown if the client cannot make a connection with the queueing module. The client can monitor the different queues (see further) by selecting *storage monitoring* in the *View* menu.
 
-### Projects overview
+#### Projects overview
 
 The stored data can be explored in this panel.
 
 ----
 
-# Storage queueing module
+## Storage queueing module
 
-## Purpose
+### Purpose
 [Apache ActiveMQ](http://activemq.apache.org/) is used as an intermediate layer between the client(s) and the storage engine. It contains 3 messaging queues:
   * storage queue: clients send analytical run storage tasks to this queue
   * stored queue: once a run has been stored successfully, the storage engine sends a confirmation message to this queue
@@ -84,10 +86,10 @@ Using a separate queueing server has several advantages:
   * The storage engine listens to the storage queue and processes storage tasks sequentially. This way, the entries in the protein and modifications tables can be kept unique.
   * If the storage engine cannot be reached by the queueing module (network problems, distributed module crash), the different messages reside on the queues and nothing gets lost.
 
-## Running
+### Running
 Run the *activemq* file with a command line tool in the _bin_ directory of the provided `apache-activemq-5.9.0` distribution. ActiveMQ runs on both Windows and Linux machines.
 
-### Remote
+#### Remote
 When running ActiveMQ on a remote server, configure the JMX ports you want to use in the `activemq.xml` file in the *conf* directory:
 
 ```
@@ -131,15 +133,15 @@ wrapper.java.additional.16=-Djava.rmi.server.hostname=<host>
 
 ----
 
-# Distributed module
+## Distributed module
 
 The distributed part is responsible for the storage of analytical runs and associated search settings, identifications and quantifications.
 
-## Configuration
+### Configuration
 
 Like the client module, the distributed module needs to connect with the database and the storage queueing module. The connection parameters are located in the `colims-distributed.properties` file in the *config* folder. The only difference is that the database password is stored there as well because the distributed module is managed by the administrator. Regular users should not be able to access it directly.
 
-## Running
+### Running
 
 Execute the following command in the `colims-distributed-x.y.z` folder where the *.jar* file is located:
 ```
