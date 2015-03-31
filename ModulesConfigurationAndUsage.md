@@ -1,6 +1,6 @@
 # Introduction
 
-Colims x.y.z can be downloaded from the [Downloads](https://code.google.com/p/colims/#Downloads] section on the home page. The zipped archive contains 3 folders
+Colims x.y.z can be downloaded from the [Downloads](https://code.google.com/p/colims/#Downloads) section on the home page. The zipped archive contains 3 folders
   * `colims-client-x.y.z`: the graphical user interface module
   * `apache-activemq-5.9.0`: the storage queueing module
   * `colims-distributed-x.y.z`: the storage engine module
@@ -132,7 +132,7 @@ The distributed part is responsible for the storage of analytical runs and assoc
 
 ## Configuration
 
-Like the client module, the distributed module needs to connect with the database and the storage queueing module. The connection paramaters are located in the `colims-distributed.properties` file in the _config_ folder. The only difference is that the database password is stored there as well because the distributed module is managed by the adminstrator. Regular users should not be able to access it directly.
+Like the client module, the distributed module needs to connect with the database and the storage queueing module. The connection parameters are located in the `colims-distributed.properties` file in the _config_ folder. The only difference is that the database password is stored there as well because the distributed module is managed by the administrator. Regular users should not be able to access it directly.
 
 ## Running
 
