@@ -1,1 +1,5 @@
 Welcome to the colims wiki!
+
+This wiki consists of two pages:
+  # DatabaseRequirementsAndSetup: how to setup the colims database [[Link Text|DatabaseRequirementsAndSetup]]
+  # ModulesConfiguration: how to setup and use the colims modules
