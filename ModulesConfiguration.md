@@ -40,22 +40,25 @@ Adjust these URLs if necessary.
 Run the colims client by double clicking the *.jar* file in the *colims-client-x.y.z* folder. First, the client module needs to connect to the database. The default database url and username values are retrieved from the `colims-client.properties` file, while the database password is not stored for security reasons. Once the connection to the database has been established, a loading screen is shown. Next, the user needs to provide application level log in credentials. The default admin user credentials are
   * name: admin
   * password: adminadmin
+
 It is highly recommended to change the default admin password once the admin user is logged in. This can be done in the admin section.
 
 ### Admin section
 
 If a user belongs to the admin group, the admin management menu is visible. It has four sub menus
-  # users: manage users and associated groups, roles and permissions
-  # instruments: manage instrument metadata
-  # materials: manage material metadata
-  # protocols: manage protocol metadata
+  1. users: manage users and associated groups, roles and permissions
+  2. instruments: manage instrument metadata
+  3. materials: manage material metadata
+  4. protocols: manage protocol metadata
+
 Colims uses controlled vocabularies (see [ols](http://www.ebi.ac.uk/ontology-lookup/)) for defining instrument, material and protocol properties.
 
 A user can be linked to groups, a group to roles and roles to permissions. Colims has four default self explanatory permissions:
-  # read: read data from the database
-  # create: insert new records into the database
-  # update: update existing records
-  # delete: delete existing data
+  1. read: read data from the database
+  2. create: insert new records into the database
+  3. update: update existing records
+  4. delete: delete existing data
+
 A warning dialog will pop up if the user doesn't have the right permissions for a specific action (e.g. create a project).
 
 ### Projects management
@@ -75,6 +78,7 @@ The stored data can be explored in this panel.
   * storage queue: clients send analytical run storage tasks to this queue
   * stored queue: once a run has been stored successfully, the storage engine sends a confirmation message to this queue
   * error queue: if something went wrong while storing, the storage engine wraps the storage task in a storage error and sends it to this queue
+
 Using a separate queueing server has several advantages:
   * ActiveMQ is widely used and has proven to be a stable component in distributed architectures.
   * The storage engine listens to the storage queue and processes storage tasks sequentially. This way, the entries in the protein and modifications tables can be kept unique.
