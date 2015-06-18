@@ -19,7 +19,7 @@ Colims x.y.z can be downloaded from the [Downloads](https://github.com/compomics
 
 The client module contains the graphical user interface (GUI). A user can run it on his local machine to
  
- * manage metadata of projects, experiments, samples, runs, users, instruments, materials, protocols...
+  * manage metadata of projects, experiments, samples, runs, users, instruments, materials, protocols...
   * send analytical run storage tasks to the storage queueing module
   * monitor the storage queueing module   
 
