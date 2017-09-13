@@ -1,6 +1,6 @@
 # Manual
 
-## Table of contents
+## [Table of contents](#table-of-contents)
 
   * [Administrative settings](#administrative-settings)
     * [User management](#user-management)
@@ -20,3 +20,21 @@
   * [Protein view](#protein-view)
   * [Queries](#queries)
   * [Tasks](#tasks)
+
+[Go to top of page](#table-of-contents)
+
+----
+
+## Administrative settings
+
+### User management
+
+### Instrument management
+
+### Material management
+
+### Protocol management
+
+## Project, experiment, and sample
+
+Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
