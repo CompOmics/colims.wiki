@@ -42,3 +42,15 @@ Colims provides tree layout to be able to keep the runs in an organized way. Use
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
 Project permissions are available at the project-level administration panel. Experiment and sample management stages let user to add additional information like storage location and related attachments. In sample management stage, protocols and materials used in the analytical runs can be stored.
+
+## Analytical run addition
+
+The first step to store analytical run is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "add run(s)..." option should be selected.
+
+![](https://github.com/compomics/colims/wiki/add_run.png)
+
+This selection will redirect to analytical run addition panel. At the moment, colims stores Peptide Shaker and MaxQuant data. Type of data to be selected is available on the left hand side of the panel.
+
+![](https://github.com/compomics/colims/wiki/peptide_shaker_add_run.png)
+
+![](https://github.com/compomics/colims/wiki/maxquant_add_run.png)
