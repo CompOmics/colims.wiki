@@ -54,3 +54,5 @@ This selection will redirect to analytical run addition panel. At the moment, co
 ![](https://github.com/compomics/colims/wiki/peptide_shaker_add_run.png)
 
 ![](https://github.com/compomics/colims/wiki/maxquant_add_run.png)
+
+Since maxQuant data has protein quantification information, relevant label chemistry should be selected by the user in order to parse correct quantification information. It is also important to provide protein quantification label for MzTab export. For non-labeled experiments, "label free" option is available.
