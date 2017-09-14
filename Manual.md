@@ -70,3 +70,13 @@ This window allows the selection of Peptide Shaker files and fasta file used in 
 ![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
 
 Since a MaxQuant experiment can have more than one combined folder, user can store each of them seperately. MqPar file is common for all combined folders and also there might be more MqPar files, so its path should be provided. MqPAr is an xml file that is used in order to do mappings between runs and protein quantification values by using experiment names. However MaxQuant allows user to create MqPar file with empty experiments section. For this reason, user should be careful that experiments tag of the xml file cannot be empty.
+
+Since the size of unidentified spectra might be too big and some users may not want to store proteins from contaminant fasta file, these data imports are optional.
+
+#### Fasta files
+
+While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and contaminant fasta files. In some cases there might be additional fasta files for MaxQuant. Colims stores fasta file information, therefore user should define fasta file before parsing. 
+
+![](https://github.com/compomics/colims/wiki/fasta_db_maganement.png)
+
+If fasta files are saved before, user can click
