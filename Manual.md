@@ -1,0 +1,40 @@
+# Manual
+
+## [Table of contents](#table-of-contents)
+
+  * [Administrative settings](#administrative-settings)
+    * [User management](#user-management)
+    * [Instrument management](#instrument-management)
+    * [Material management](#material-management)
+    * [Protocol management](#protocol-management)
+  * [Project, experiment, and sample](#project-experiment-and-sample)
+  * [Analytical run addition](#analytical-run-addition)
+    * [Data type selection](#data-type-selection)
+    * [File selection](#file-selection)
+      * [Fasta files](#fasta-files)
+      * [Label selection](#label-selection)
+  * [Analytical run view](#analytical-run-view)
+  * [Export](#export)
+    * [MzIdentML export](#MzIdentML-export)
+    * [MzTab export](#MzTab-export)
+  * [Protein view](#protein-view)
+  * [Queries](#queries)
+  * [Tasks](#tasks)
+
+[Go to top of page](#table-of-contents)
+
+----
+
+## Administrative settings
+
+### User management
+
+### Instrument management
+
+### Material management
+
+### Protocol management
+
+## Project, experiment, and sample
+
+Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
