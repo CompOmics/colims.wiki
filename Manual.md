@@ -51,8 +51,22 @@ The first step to store analytical run is to click "other" button on the left bu
 
 This selection will redirect to analytical run addition panel. At the moment, colims stores Peptide Shaker and MaxQuant data. Type of data to be selected is available on the left hand side of the panel.
 
+### Data type selection
+
 ![](https://github.com/compomics/colims/wiki/peptide_shaker_add_run.png)
 
 ![](https://github.com/compomics/colims/wiki/maxquant_add_run.png)
 
 Since maxQuant data has protein quantification information, relevant label chemistry should be selected by the user in order to parse correct quantification information. It is also important to provide protein quantification label for MzTab export. For non-labeled experiments, "label free" option is available.
+
+### File selection
+
+Since Peptide Shaker and MaxQuant have different type and amount of data to parse, colims provides two different panels for file selection. 
+
+![](https://github.com/compomics/colims/wiki/peptide_shaker_file_add.png)
+
+This window allows the selection of Peptide Shaker files and fasta file used in Peptide Shaker. After adding files, finish button will start the parsing and the saving process.
+
+![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
+
+Since a MaxQuant experiment can have more than one combined folder, user can store each of them seperately. MqPar file is common for all combined folders and also there might be more MqPar files, so its path should be provided. MqPAr is an xml file that is used in order to do mappings between runs and protein quantification values by using experiment names. However MaxQuant allows user to create MqPar file with empty experiments section. For this reason, user should be careful that experiments tag of the xml file cannot be empty.
