@@ -38,3 +38,7 @@
 ## Project, experiment, and sample
 
 Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
+
+![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
+
+Project permissions are available at the project-level administration panel. Experiment and sample management stages let user to add additional information like storage location and related attachments. In sample management stage, protocols and materials used in the analytical runs can be stored.
