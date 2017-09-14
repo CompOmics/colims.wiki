@@ -35,6 +35,8 @@
 
 ### Protocol management
 
+[Go to top of page](#table-of-contents)
+
 ## Project, experiment, and sample
 
 Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
@@ -42,6 +44,8 @@ Colims provides tree layout to be able to keep the runs in an organized way. Use
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
 Project permissions are available at the project-level administration panel. Experiment and sample management stages let user to add additional information like storage location and related attachments. In sample management stage, protocols and materials used in the analytical runs can be stored.
+
+[Go to top of page](#table-of-contents)
 
 ## Analytical run addition
 
@@ -79,4 +83,6 @@ While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and
 
 ![](https://github.com/compomics/colims/wiki/fasta_db_maganement.png)
 
-If fasta files are saved before, user can click
+If fasta files are saved before, user can select the related fasta file. There is also a filter option by fasta file type. Fasta files are editable and user can add another fasta file.
+
+![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
