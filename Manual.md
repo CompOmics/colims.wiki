@@ -90,3 +90,13 @@ If fasta files are saved before, user can select the related fasta file. There i
 ![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
 
 While adding a fasta file to database, choosing correct header parse rule (for MaxQuant only) and providing database name are crucial. Colims provides databases listed in EMBL-EBI website. Since MzTab export must include database information of the fasta file, mapping should be provided by the user. Also, Colims parses fasta files and creates map using protein accession as a key. Protein IDs in protein group file (MaxQuant) and keys in fasta database map should match. Since protein group files differ and there are many type of fasta files, user should test by clicking the "test" button next to the parse rule. If it is needed, a new regular expression (parse rule) can be added by clicking on the "add" button. For contaminants, the same parse rule used for primary fasta file can be chosen.
+
+[Go to top of page](#table-of-contents)
+
+#### Label selection
+
+Label selection is shown when there is SILAC or iCAT labeled experiment (MaxQuant only). In order to keep the database size minimal user is asked to choose label of interest whereas those experiments have many labels. 
+
+![](https://github.com/compomics/colims/wiki/label_selection.png)
+
+User can click on the optional header(s) from "availabe" frame and move it to "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
