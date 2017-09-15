@@ -77,6 +77,8 @@ Since a MaxQuant experiment can have more than one combined folder, user can sto
 
 Since the size of unidentified spectra might be too big and some users may not want to store proteins from contaminant fasta file, these data imports are optional.
 
+[Go to top of page](#table-of-contents)
+
 #### Fasta files
 
 While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and contaminant fasta files. In some cases there might be additional fasta files for MaxQuant. Colims stores fasta file information, therefore user should define fasta file before parsing. 
@@ -86,3 +88,5 @@ While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and
 If fasta files are saved before, user can select the related fasta file. There is also a filter option by fasta file type. Fasta files are editable and user can add another fasta file.
 
 ![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
+
+While adding a fasta file to database, choosing correct header parse rule (for MaxQuant only) and providing database name are crucial. Colims provides databases listed in EMBL-EBI website. Since MzTab export must include database information of the fasta file, mapping should be provided by the user. Also, Colims parses fasta files and creates map using protein accession as a key. Protein IDs in protein group file (MaxQuant) and keys in fasta database map should match. Since protein group files differ and there are many type of fasta files, user should test by clicking the "test" button next to the parse rule. If it is needed, a new regular expression (parse rule) can be added by clicking on the "add" button. For contaminants, the same parse rule used for primary fasta file can be chosen.
