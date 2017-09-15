@@ -35,6 +35,8 @@
 
 ### Protocol management
 
+[Go to top of page](#table-of-contents)
+
 ## Project, experiment, and sample
 
 Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
@@ -42,6 +44,8 @@ Colims provides tree layout to be able to keep the runs in an organized way. Use
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
 Project permissions are available at the project-level administration panel. Experiment and sample management stages let user to add additional information like storage location and related attachments. In sample management stage, protocols and materials used in the analytical runs can be stored.
+
+[Go to top of page](#table-of-contents)
 
 ## Analytical run addition
 
@@ -70,3 +74,19 @@ This window allows the selection of Peptide Shaker files and fasta file used in 
 ![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
 
 Since a MaxQuant experiment can have more than one combined folder, user can store each of them seperately. MqPar file is common for all combined folders and also there might be more MqPar files, so its path should be provided. MqPAr is an xml file that is used in order to do mappings between runs and protein quantification values by using experiment names. However MaxQuant allows user to create MqPar file with empty experiments section. For this reason, user should be careful that experiments tag of the xml file cannot be empty.
+
+Since the size of unidentified spectra might be too big and some users may not want to store proteins from contaminant fasta file, these data imports are optional.
+
+[Go to top of page](#table-of-contents)
+
+#### Fasta files
+
+While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and contaminant fasta files. In some cases there might be additional fasta files for MaxQuant. Colims stores fasta file information, therefore user should define fasta file before parsing. 
+
+![](https://github.com/compomics/colims/wiki/fasta_db_maganement.png)
+
+If fasta files are saved before, user can select the related fasta file. There is also a filter option by fasta file type. Fasta files are editable and user can add another fasta file.
+
+![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
+
+While adding a fasta file to database, choosing correct header parse rule (for MaxQuant only) and providing database name are crucial. Colims provides databases listed in EMBL-EBI website. Since MzTab export must include database information of the fasta file, mapping should be provided by the user. Also, Colims parses fasta files and creates map using protein accession as a key. Protein IDs in protein group file (MaxQuant) and keys in fasta database map should match. Since protein group files differ and there are many type of fasta files, user should test by clicking the "test" button next to the parse rule. If it is needed, a new regular expression (parse rule) can be added by clicking on the "add" button. For contaminants, the same parse rule used for primary fasta file can be chosen.
