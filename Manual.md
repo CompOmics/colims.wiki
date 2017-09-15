@@ -13,7 +13,7 @@
     * [File selection](#file-selection)
       * [Fasta files](#fasta-files)
       * [Label selection](#label-selection)
-  * [Analytical run view](#analytical-run-view)
+  * [Update delete analytical run](#update-delete-analytical-run)
   * [Export](#export)
     * [MzIdentML export](#MzIdentML-export)
     * [MzTab export](#MzTab-export)
@@ -100,3 +100,13 @@ Label selection is shown when there is SILAC or iCAT labeled experiment (MaxQuan
 ![](https://github.com/compomics/colims/wiki/label_selection.png)
 
 User can click on the optional header(s) from "availabe" frame and move it to "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
+
+## Update delete analytical run
+
+The first step to view analytical runs is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "view runs..." option should be selected.
+
+![](https://github.com/compomics/colims/wiki/view_run.png)
+
+![](https://github.com/compomics/colims/wiki/run_update_delete.png)
+
+Analytical runs can be viewed, updated and deleted.
