@@ -110,3 +110,7 @@ The first step to view analytical runs is to click "other" button on the left bu
 ![](https://github.com/compomics/colims/wiki/run_update_delete.png)
 
 Analytical runs can be viewed, updated and deleted.
+
+## Export
+
+Colims generates mzIdentML file which is the HUPO-PSI standard for protein/peptide identifications in order user to do complete submission to Pride. Another export option of colims is MzTab which is light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
