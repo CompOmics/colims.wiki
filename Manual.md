@@ -121,7 +121,12 @@ Colims generates mzIdentML file which is the HUPO-PSI standard for protein/pepti
 
 The first step to export mzTab file is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "export to mzTab..." option should be selected.
 
-![](https://github.com/compomics/colims/wiki/export-mztab.png)
+![](https://github.com/compomics/colims/wiki/export_mztab.png)
 
 ![](https://github.com/compomics/colims/wiki/mztab-export-1.png)
 
+MzTab type is available on the right hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, user will be asked to match quantification reagent and quantification labels.
+
+![](https://github.com/compomics/colims/wiki/mztab-export-2.png)
+
+In the second MzTab export panel, study variable(s) should be created and assays should be matched with the study variables. This process can be completed by clicking "proceed" button. MzTab export might take several minutes depending on the size of the experiment.
