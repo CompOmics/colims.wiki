@@ -118,7 +118,7 @@ Analytical runs can be viewed, updated and deleted.
 Colims generates mzIdentML file which is the HUPO-PSI standard for protein/peptide identifications in order user to do complete submission to Pride. Another export option of colims is MzTab which is light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
 
 ### MzIdentML export
-
+---
 ### MzTab export
 
 The first step to export mzTab file is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "export to mzTab..." option should be selected.
