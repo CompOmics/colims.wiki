@@ -127,7 +127,7 @@ The first step to export mzTab file is to click "other" button on the left butto
 
 ![](https://github.com/compomics/colims/wiki/mztab-export-1.png)
 
-MzTab type is available on the right hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, user will be asked to match quantification reagent and quantification labels.
+MzTab type is available on the left hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, user will be asked to match quantification reagent and quantification labels.
 
 ![](https://github.com/compomics/colims/wiki/mztab-export-2.png)
 
@@ -138,3 +138,13 @@ In the second MzTab export panel, study variable(s) should be created and assays
 ## Protein view
 
 ![](https://github.com/compomics/colims/wiki/protein-view.png)
+
+Protein view panel is accessible by clicking "Proteins" tab on the right hand side of the main page. This panel displays protein groups of selected analytical run(s), and related PSMs under protein groups, and spectrums of the selected PSM. user can also visualize annotated spectrum by double clicking on it.
+
+## Queries
+
+Queries panel is accessible by clicking "Queries" tab on the right hand side of the main page. This panel allows direct access to database to retrive information by using SQL queries.
+
+## Tasks
+
+This panel is also reachable from "Tasks" tab on the right hand side of the main page. User can follow the stages of the analytical run addition process. If any error occurs during parsing, the process will be shown on the errors panel and user will be able to modify the search and rerun. Completed processes are shown on the completed panel to inform the user.
