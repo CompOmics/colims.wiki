@@ -134,3 +134,7 @@ MzTab type is available on the right hand side of the first mzTab export panel. 
 In the second MzTab export panel, study variable(s) should be created and assays should be matched with the study variables. This process can be completed by clicking "proceed" button. MzTab export might take several minutes depending on the size of the experiment.
 
 [Go to top of page](#table-of-contents)
+
+## Protein view
+
+![](https://github.com/compomics/colims/wiki/protein-view.png)
