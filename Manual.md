@@ -15,8 +15,8 @@
       * [Label selection](#label-selection)
   * [Update delete analytical run](#update-delete-analytical-run)
   * [Export](#export)
-    * [MzIdentML export](#MzIdentML-export)
-    * [MzTab export](#MzTab-export)
+    * [MzIdentML export](#mzidentml-export)
+    * [MzTab export](#mztab-export)
   * [Protein view](#protein-view)
   * [Queries](#queries)
   * [Tasks](#tasks)
@@ -111,8 +111,30 @@ The first step to view analytical runs is to click "other" button on the left bu
 
 Analytical runs can be viewed, updated and deleted.
 
+[Go to top of page](#table-of-contents)
+
 ## Export
 
 Colims generates mzIdentML file which is the HUPO-PSI standard for protein/peptide identifications in order user to do complete submission to Pride. Another export option of colims is MzTab which is light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
 
+### MzIdentML export
+---
+### MzTab export
+
+The first step to export mzTab file is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "export to mzTab..." option should be selected.
+
+![](https://github.com/compomics/colims/wiki/export_mztab.png)
+
 ![](https://github.com/compomics/colims/wiki/mztab-export-1.png)
+
+MzTab type is available on the right hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, user will be asked to match quantification reagent and quantification labels.
+
+![](https://github.com/compomics/colims/wiki/mztab-export-2.png)
+
+In the second MzTab export panel, study variable(s) should be created and assays should be matched with the study variables. This process can be completed by clicking "proceed" button. MzTab export might take several minutes depending on the size of the experiment.
+
+[Go to top of page](#table-of-contents)
+
+## Protein view
+
+![](https://github.com/compomics/colims/wiki/protein-view.png)
