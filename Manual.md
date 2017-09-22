@@ -148,3 +148,5 @@ Queries panel is accessible by clicking "Queries" tab on the right hand side of 
 ## Tasks
 
 This panel is also reachable from "Tasks" tab on the right hand side of the main page. User can follow the stages of the analytical run addition process. If any error occurs during parsing, the process will be shown on the errors panel and user will be able to modify the search and rerun. Completed processes are shown on the completed panel to inform the user.
+
+[Go to top of page](#table-of-contents)
