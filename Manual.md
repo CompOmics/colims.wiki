@@ -37,13 +37,14 @@
 
 [Go to top of page](#table-of-contents)
 
-## Project, experiment, and sample
+## Project, experiment, sample and run management
 
-Colims provides tree layout to be able to keep the runs in an organized way. User can create different projects and each project can have multiple experiments and each experiment can include desired number of samples. Sample is the leaf node of the tree where runs are stored.
+In order to store analytical runs in an organised way, colims provides the following hierarchical structure; 
+a project consists of one or more experiments, an experiment has one or more samples and a sample contains one or more analytical runs. When storing a MaxQuant experiment for example, a user has to select a single sample where all the runs of the experiment will be added to. A user with the right permissions can remove projects, experiments, samples and runs but caution is advised because all underlying database entities (spectra, psms, peptides, ...) will be removed as well.
 
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
-Project permissions are available at the project-level administration panel. Experiment and sample management stages let user to add additional information like storage location and related attachments. In sample management stage, protocols and materials used in the analytical runs can be stored.
+Project permissions can be configured in the project-level administration panel. In the experiment and sample management stages, a user can add additional information like storage location and attachments (images, text files, ...). The attachments are stored in the database in binary format so please don't use this for storing RAW files. Protocols and materials used in the analytical runs can be stored.
 
 [Go to top of page](#table-of-contents)
 
