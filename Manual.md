@@ -90,7 +90,9 @@ A FASTA database has to be saved once before using it for storing runs. FASTA fi
 
 ![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
 
-When adding FASTA files to the database, choosing the correct header parse rule (for MaxQuant only) is crucial for successfully parsing the data to import. The header parse rule makes it possible for colims to link the protein accessions from the FASTA database to the protein IDs from the MaxQuant result files. Providing the database name is again important for exporting data. You can choose out of all databases listed at the EMBL-EBI website. Providing the correct FASTA metadata again is important for exporting data. Colims parses FASTA files for retrieving the protein sequence. Protein IDs in protein group file (MaxQuant) and keys in fasta database map should match. Since protein group files differ and there are many type of fasta files, user should test by clicking the "test" button next to the parse rule. If it is needed, a new regular expression (parse rule) can be added by clicking on the "add" button. For contaminants, the same parse rule used for primary fasta file can be chosen.
+When adding FASTA files to the database, choosing the correct header parse rule (for MaxQuant only) is crucial for successfully parsing the data to import. The header parse rule enables colims to link the protein accessions from the FASTA database to the protein IDs from the MaxQuant result files. The result of the header parse rule can be previewed by clicking on the "test" button next to the parse rule drop down box. If necessary, a new regular expression (parse rule) can be added by clicking on the "add" button.
+
+Providing the database name is again important for exporting data. You can choose out of all databases listed on the EMBL-EBI website.  For contaminants, the same parse rule used for primary fasta file can be chosen.
 
 [Go to top of page](#table-of-contents)
 
