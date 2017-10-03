@@ -74,7 +74,7 @@ This window allows the selection of PeptideShaker files and the used FASTA file.
 
 ![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
 
-Because a MaxQuant experiment could have different combined folders, the user has to select the relevant one, as well as the mqpar.xml file. The mqpar.xml is an xml file that is used to do mappings between runs and protein quantification values by using experiment names. For this reason, user should provide experiments tags when setting up the experiment in MaxQuant.
+Because a MaxQuant experiment could have different combined folders, the user has to select the relevant one, as well as the mqpar.xml file. The mqpar.xml is an xml file that is used to do the mapping between runs and protein quantification values by using experiment names. For this reason, user should provide experiments tags when setting up the experiment in MaxQuant.
 
 To avoid unnecessary growing of the database, storing unidentified spectra and proteins from the contaminants file is optional.
 
