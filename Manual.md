@@ -50,11 +50,11 @@ Project permissions can be configured in the project metadata management panel. 
 
 ## Analytical run addition
 
-The first step to store analytical run is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "add run(s)..." option should be selected.
+Click the "other..." button on the left bottom of the main page. From the menu as seen below, select the "add run(s)..." option.
 
 ![](https://github.com/compomics/colims/wiki/add_run.png)
 
-This selection will redirect to analytical run addition panel. At the moment, colims stores Peptide Shaker and MaxQuant data. Type of data to be selected is available on the left hand side of the panel.
+This selection will redirect you to analytical run addition panel. At the moment, colims can store PeptideShaker and MaxQuant data. Type of data to be selected is available on the left hand side of the first panel in the run storage wizard.
 
 ### Data type selection
 
