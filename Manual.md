@@ -54,7 +54,7 @@ Click the "other..." button on the left bottom of the main page. From the menu a
 
 ![](https://github.com/compomics/colims/wiki/add_run.png)
 
-This selection will redirect you to analytical run addition panel. At the moment, colims can store PeptideShaker and MaxQuant data. Type of data to be selected is available on the left hand side of the first panel in the run storage wizard.
+This selection will redirect you to analytical run addition panel. At the moment, colims supports PeptideShaker and MaxQuant data. Choose the data type on the left hand side of the first panel of the run storage wizard.
 
 ### Data type selection
 
@@ -62,31 +62,31 @@ This selection will redirect you to analytical run addition panel. At the moment
 
 ![](https://github.com/compomics/colims/wiki/maxquant_add_run.png)
 
-Since maxQuant data has protein quantification information, relevant label chemistry should be selected by the user in order to parse correct quantification information. It is also important to provide protein quantification label for MzTab export. For non-labeled experiments, "label free" option is available.
+For MaxQuant data, select the relevant quantification method in order to parse quantification information. Providing the correct quantification method metadata is important for MzTab export for example. For non-labeled experiments, choose "label free".
 
 ### File selection
 
-Since Peptide Shaker and MaxQuant have different type and amount of data to parse, colims provides two different panels for file selection. 
+PeptideShaker and MaxQuant have different input data to parse, so colims provides two different panels for file selections. 
 
 ![](https://github.com/compomics/colims/wiki/peptide_shaker_file_add.png)
 
-This window allows the selection of Peptide Shaker files and fasta file used in Peptide Shaker. After adding files, finish button will start the parsing and the saving process.
+This window allows the selection of PeptideShaker files and the used FASTA file. After adding files, the finish button will send a task to the storage module and the parsing and storage process will start.
 
 ![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
 
-Since a MaxQuant experiment can have more than one combined folder, user can store each of them seperately. MqPar file is common for all combined folders and also there might be more MqPar files, so its path should be provided. MqPAr is an xml file that is used in order to do mappings between runs and protein quantification values by using experiment names. However MaxQuant allows user to create MqPar file with empty experiments section. For this reason, user should be careful that experiments tag of the xml file cannot be empty.
+Because a MaxQuant experiment could have different combined folders, the user has to select the relevant one, as well as the mqpar.xml file. The mqpar.xml is an xml file that is used to do mappings between runs and protein quantification values by using experiment names. For this reason, user should provide experiments tags when setting up the experiment in MaxQuant.
 
-Since the size of unidentified spectra might be too big and some users may not want to store proteins from contaminant fasta file, these data imports are optional.
+To avoid unnecessary growing of the database, storing unidentified spectra and proteins from the contaminants file is optional.
 
 [Go to top of page](#table-of-contents)
 
 #### Fasta files
 
-While Peptide Shaker import needs only one fasta file, MaxQuant uses primary and contaminant fasta files. In some cases there might be additional fasta files for MaxQuant. Colims stores fasta file information, therefore user should define fasta file before parsing. 
+While PeptideShaker import requires a single fasta file, MaxQuant uses a primary, a contaminant and optional additional FASTA files. Colims stores FASTA metadata information for export purposes.
 
 ![](https://github.com/compomics/colims/wiki/fasta_db_maganement.png)
 
-If fasta files are saved before, user can select the related fasta file. There is also a filter option by fasta file type. Fasta files are editable and user can add another fasta file.
+A FASTA database has to be saved once before using it for storing runs. FASTA files are editable and user can add another fasta file.
 
 ![](https://github.com/compomics/colims/wiki/fasta_db_add.png)
 
