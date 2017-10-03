@@ -92,21 +92,21 @@ A FASTA database has to be saved once before using it for storing runs. FASTA fi
 
 When adding FASTA files to the database, choosing the correct header parse rule (for MaxQuant only) is crucial for successfully parsing the data to import. The header parse rule enables colims to link the protein accessions from the FASTA database to the protein IDs from the MaxQuant result files. The result of the header parse rule can be previewed by clicking on the "test" button next to the parse rule drop down box. If necessary, a new regular expression (parse rule) can be added by clicking on the "add" button.
 
-Providing the database name is again important for exporting data. You can choose out of all databases listed on the EMBL-EBI website.  For contaminants, the same parse rule used for primary fasta file can be chosen.
+Providing the database name is again important for exporting data. You can choose out of all databases listed on the EMBL-EBI website.
 
 [Go to top of page](#table-of-contents)
 
 #### Label selection
 
-Label selection is shown when there is SILAC or iCAT labeled experiment (MaxQuant only). In order to keep the database size minimal user is asked to choose label of interest whereas those experiments have many labels. 
+The label selection dialog is shown when importing a SILAC or iCAT MaxQuant experiment. In order to save database space the user is asked to choose label of interest whereas those experiments have many labels. 
 
 ![](https://github.com/compomics/colims/wiki/label_selection.png)
 
-User can click on the optional header(s) from "availabe" frame and move it to "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
+Click on the optional header(s) from "available" frame and move it to "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
 
-## Update delete analytical run
+## Analytical runs management dialog
 
-The first step to view analytical runs is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "view runs..." option should be selected.
+Click "other" button on the bottom left of the main page. From the menu as it is seen below, click "view runs...".
 
 ![](https://github.com/compomics/colims/wiki/view_run.png)
 
@@ -118,23 +118,25 @@ Analytical runs can be viewed, updated and deleted.
 
 ## Export
 
-Colims generates mzIdentML file which is the HUPO-PSI standard for protein/peptide identifications in order user to do complete submission to Pride. Another export option of colims is MzTab which is light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
+Colims generates mzIdentML files - the HUPO-PSI standard for protein/peptide identifications - for submissions to [ProteomeXchange](http://www.proteomexchange.org/). Another export option of colims is MzTab - a light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
 
 ### MzIdentML export
----
+
+Select one or more runs from the analytical runs management dialog and click on the "export" button. Provide a file name and export directory and optionally export the spectra in MGF format.
+
 ### MzTab export
 
-The first step to export mzTab file is to click "other" button on the left buttom of the main page. From the menu as it is seen below, "export to mzTab..." option should be selected.
+The first step to export an mzTab file is to click "other" button on the left buttom of the main page. From the menu as it is seen below, click on "export to mzTab...".
 
 ![](https://github.com/compomics/colims/wiki/export_mztab.png)
 
 ![](https://github.com/compomics/colims/wiki/mztab-export-1.png)
 
-MzTab type is available on the left hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, user will be asked to match quantification reagent and quantification labels.
+The mzTab type is available on the left hand side of the first mzTab export panel. Assays are automatically generated depending on the number of analytical runs and quantification reagents. For some labels used in MaxQuant, the user will be asked to match quantification reagents and quantification labels.
 
 ![](https://github.com/compomics/colims/wiki/mztab-export-2.png)
 
-In the second MzTab export panel, study variable(s) should be created and assays should be matched with the study variables. This process can be completed by clicking "proceed" button. MzTab export might take several minutes depending on the size of the experiment.
+In the second mzTab export panel, create study variable(s) and match them with assays. The mzTab export might take several minutes depending on the size of the experiment.
 
 [Go to top of page](#table-of-contents)
 
@@ -142,7 +144,7 @@ In the second MzTab export panel, study variable(s) should be created and assays
 
 ![](https://github.com/compomics/colims/wiki/protein-view.png)
 
-Protein view panel is accessible by clicking "Proteins" tab on the right hand side of the main page. This panel displays protein groups of selected analytical run(s), and related PSMs under protein groups, and spectrums of the selected PSM. user can also visualize annotated spectrum by double clicking on it.
+The protein view panel is accessible by clicking "Proteins" tab on the right hand side of the main page. This panel displays protein groups for the selected analytical run(s), peptides for the selected protein group, and peptide-to-spectrum matches (PSM) for the selected peptide. Double clicking on a PSM shows the annotated spectrum.
 
 ## Queries
 
