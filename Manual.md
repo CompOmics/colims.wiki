@@ -44,7 +44,7 @@ a project consists of one or more experiments, an experiment has one or more sam
 
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
-Project permissions can be configured in the project-level administration panel. In the experiment and sample management stages, a user can add additional information like storage location and attachments (images, text files, ...). The attachments are stored in the database in binary format so please don't use this for storing RAW files. Protocols and materials used in the analytical runs can be stored.
+Project permissions can be configured in the project metadata management panel. In the experiment metadata management panel, a user can add additional information like a storage location and attachments (images, text files, ...). The attachments are stored in the database in binary format so don't use it for storing RAW files. Used protocols and materials can be added in the sample metadata management panel. In the analytical run management panel, an instrument, a storage location and attachments are configurable.
 
 [Go to top of page](#table-of-contents)
 
