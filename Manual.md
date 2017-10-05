@@ -8,12 +8,12 @@
     * [Material management](#material-management)
     * [Protocol management](#protocol-management)
   * [Project, experiment, and sample](#project-experiment-and-sample)
-  * [Analytical run addition](#analytical-run-addition)
+  * [Analytical runs addition](#analytical-runs-addition)
     * [Data type selection](#data-type-selection)
     * [File selection](#file-selection)
       * [Fasta files](#fasta-files)
       * [Label selection](#label-selection)
-  * [Update delete analytical run](#update-delete-analytical-run)
+  * [Analytical run management](#analytical-run-management)
   * [Export](#export)
     * [MzIdentML export](#mzidentml-export)
     * [MzTab export](#mztab-export)
@@ -48,7 +48,7 @@ Project permissions can be configured in the project metadata management panel. 
 
 [Go to top of page](#table-of-contents)
 
-## Analytical run addition
+## Analytical runs addition
 
 Click the "other..." button on the bottom left of the main page. From the menu as seen below, select the "add run(s)..." option.
 
@@ -104,7 +104,7 @@ The label selection dialog is shown when importing a SILAC or iCAT MaxQuant expe
 
 Click on the optional header(s) from the "available" frame and move it to the "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
 
-## Analytical runs management dialog
+## Analytical run management
 
 Click "other" button on the bottom left of the main page. From the menu as it is seen below, click "view runs...".
 
