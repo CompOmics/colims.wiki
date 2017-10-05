@@ -27,11 +27,15 @@
 
 ## Administrative settings
 
-An admin user has access to the admin menu item of the "Edit" menu with which users, instruments, materials and protocols can be added, updated or deleted.
+An admin user has access to the admin menu item of the "Edit" menu with which users, instruments, materials and protocols can be added, updated or deleted. The created entities can then be used by all users when adding runs or providing metadata. 
+
+Controlled vocabulary terms are used to define the different properties of an instrument for example. Although this requires some effort to set up an instrument, protocol, ..., it makes to export of data into the standard formats (mzIdentMl, mzTab) a lot easier.
 
 ### User management
 
+![](https://github.com/compomics/colims/wiki/user-management.png)
 
+This dialog enables an admin user to add, update and delete users and their related entities (groups, roles and permissions). A user has one or more groups, a group has one or more roles and a role has some permissions. The default permissions are mostly database related (create, delete, read and update). The user role management is pretty basic for the moment but enables colims to add features related to this in the future.
 
 ### Instrument management
 
