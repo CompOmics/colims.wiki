@@ -13,7 +13,7 @@
     * [File selection](#file-selection)
       * [Fasta files](#fasta-files)
       * [Label selection](#label-selection)
-  * [Analytical run management](#analytical-run-management)
+  * [Analytical runs management](#analytical-run-management)
   * [Export](#export)
     * [MzIdentML export](#mzidentml-export)
     * [MzTab export](#mztab-export)
@@ -104,7 +104,7 @@ The label selection dialog is shown when importing a SILAC or iCAT MaxQuant expe
 
 Click on the optional header(s) from the "available" frame and move it to the "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
 
-## Analytical run management
+## Analytical runs management
 
 Click "other" button on the bottom left of the main page. From the menu as it is seen below, click "view runs...".
 
