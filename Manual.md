@@ -45,7 +45,7 @@ This dialog enables the configuration of mass spectrometry instruments. Clicking
 
 ![](https://github.com/compomics/colims/wiki/instrument-management-2.png)
 
-An instrument is defined by a type, a source, a detector and one or more analyzers. Clicking on "SOURCE" in the left hand panel for example, shows the available and and added source ontology terms. If you want to add or edit an existing source, click on the "edit..." button.
+An instrument is defined by a type, a source, a detector and one or more analyzers. Clicking on "SOURCE" in the left hand panel for example, shows the available and and added source ontology terms. If you want to add or edit an existing source, click on the "add..." or "edit..." button respectively.
 
 ![](https://github.com/compomics/colims/wiki/instrument-management-3.png)
 
