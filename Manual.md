@@ -27,7 +27,11 @@
 
 ## Administrative settings
 
+An admin user has access to the admin menu item of the "Edit" menu with which users, instruments, materials and protocols can be added, updated or deleted.
+
 ### User management
+
+
 
 ### Instrument management
 
