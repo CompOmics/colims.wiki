@@ -29,7 +29,7 @@
 
 An admin user has access to the admin menu item of the "Edit" menu with which users, instruments, materials and protocols can be added, updated or deleted. The created entities can then be used by all users when adding runs or providing metadata. 
 
-Controlled vocabulary terms are used to define the different properties of an instrument for example. Although this requires some effort to set up an instrument, protocol, ..., it makes to export of data into the standard formats (mzIdentMl, mzTab) a lot easier.
+Controlled vocabulary or ontology terms are used to define the different properties of an instrument for example. Although this requires some effort to set up an instrument, protocol, ..., it makes to export of data into the standard formats (mzIdentMl, mzTab) a lot easier.
 
 ### User management
 
@@ -39,9 +39,33 @@ This dialog enables an admin user to add, update and delete users and their rela
 
 ### Instrument management
 
+![](https://github.com/compomics/colims/wiki/instrument-management-1.png)
+
+This dialog enables the configuration of mass spectrometry instruments. Clicking on the "add" or selecting an existing instrument and clicking on the "edit" button opens the instrument management dialog. 
+
+![](https://github.com/compomics/colims/wiki/instrument-management-2.png)
+
+An instrument is defined by a type, a source, a detector and one or more analyzers. Clicking on "SOURCE" in the left hand panel for example, shows the available and and added source ontology terms. If you want to add or edit an existing source, click on the "edit..." button.
+
+![](https://github.com/compomics/colims/wiki/instrument-management-3.png)
+
+Clicking on an existing source ontology term shows the ontology label, the term name and accession and the term definition. Adding a new term pops up the "Ontology Lookup Service (OLS)" dialog.
+
+![](https://github.com/compomics/colims/wiki/instrument-management-4.png)
+
+This dialog uses the [ontology lookup service](https://www.ebi.ac.uk/ols/index) rest service for browsing different ontologies for the appropriate term. The same dialog is also used for defining material and protocol entities for example. In the "Search settings" tab, the ontologies and search fields can be configured. Clicking on the "retrieve all" button gets all the available ontologies to choose out of.
+
+![](https://github.com/compomics/colims/wiki/instrument-management-5.png)
+
+By default, only the label and synonym fields are searched as shown in the search fields panel.
+
 ### Material management
 
+A material has a species ontology term and optional tissue, cell type and compartment terms.
+
 ### Protocol management
+
+A protocol can have reduction, enzyme, cell based, chemical labeling and other ontology terms.
 
 [Go to top of page](#table-of-contents)
 
