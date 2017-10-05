@@ -7,7 +7,7 @@
     * [Instrument management](#instrument-management)
     * [Material management](#material-management)
     * [Protocol management](#protocol-management)
-  * [Project, experiment, and sample](#project-experiment-and-sample)
+  * [Project, experiment, and sample](#project-experiment-sample-and-run-management)
   * [Analytical runs addition](#analytical-runs-addition)
     * [Data type selection](#data-type-selection)
     * [File selection](#file-selection)
@@ -37,6 +37,8 @@ Controlled vocabulary or ontology terms are used to define the different propert
 
 This dialog enables an admin user to add, update and delete users and their related entities (groups, roles and permissions). A user has one or more groups, a group has one or more roles and a role has some permissions. The default permissions are mostly database related (create, delete, read and update). The user role management is pretty basic for the moment but enables colims to add features related to this in the future.
 
+[Go to top of page](#table-of-contents)
+
 ### Instrument management
 
 ![](https://github.com/compomics/colims/wiki/instrument-management-1.png)
@@ -59,6 +61,8 @@ This dialog uses the [ontology lookup service](https://www.ebi.ac.uk/ols/index) 
 
 By default, only the label and synonym fields are searched as shown in the search fields panel.
 
+[Go to top of page](#table-of-contents)
+
 ### Material management
 
 A material has a species ontology term and optional tissue, cell type and compartment terms.
@@ -66,6 +70,8 @@ A material has a species ontology term and optional tissue, cell type and compar
 ### Protocol management
 
 A protocol can have reduction, enzyme, cell based, chemical labeling and other ontology terms.
+
+[Go to top of page](#table-of-contents)
 
 [Go to top of page](#table-of-contents)
 
