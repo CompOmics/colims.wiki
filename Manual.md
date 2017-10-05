@@ -73,8 +73,6 @@ A protocol can have reduction, enzyme, cell based, chemical labeling and other o
 
 [Go to top of page](#table-of-contents)
 
-[Go to top of page](#table-of-contents)
-
 ## Project, experiment, sample and run management
 
 In order to store analytical runs in an organised way, colims provides the following hierarchical structure; 
