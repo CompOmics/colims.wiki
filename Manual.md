@@ -40,21 +40,21 @@
 ## Project, experiment, sample and run management
 
 In order to store analytical runs in an organised way, colims provides the following hierarchical structure; 
-a project consists of one or more experiments, an experiment has one or more samples and a sample contains one or more analytical runs. When storing a MaxQuant experiment for example, a user has to select a single sample where all the runs of the experiment will be added to. A user with the right permissions can remove projects, experiments, samples and runs but caution is advised because all underlying database entities (spectra, psms, peptides, ...) will be removed as well.
+a project consists of one or more experiments, an experiment has one or more samples and a sample contains one or more analytical runs. When storing a MaxQuant experiment for example, a user has to select a single sample where all the runs of the experiment will be added to. A user with the right permissions can remove projects, experiments, samples and runs but caution is advised because all underlying database entities (spectra, peptides, protein groups ...) will be removed as well.
 
 ![](https://github.com/compomics/colims/wiki/project-exp-sample.png)
 
-Project permissions can be configured in the project metadata management panel. In the experiment metadata management panel, a user can add additional information like a storage location and attachments (images, text files, ...). The attachments are stored in the database in binary format so don't use it for storing RAW files. Used protocols and materials can be added in the sample metadata management panel. In the analytical run management panel, an instrument, a storage location and attachments are configurable.
+Project permissions can be configured in the project metadata management panel. In the experiment metadata management panel, a user can add additional information like a storage location and attachments (images, text files, ...). The attachments are stored in the database in binary format so don't use it for storing RAW or other big files. Used protocols and materials can be added in the sample metadata management panel. In the analytical run management panel, an instrument, a storage location and attachments are configurable.
 
 [Go to top of page](#table-of-contents)
 
 ## Analytical run addition
 
-Click the "other..." button on the left bottom of the main page. From the menu as seen below, select the "add run(s)..." option.
+Click the "other..." button on the bottom left of the main page. From the menu as seen below, select the "add run(s)..." option.
 
 ![](https://github.com/compomics/colims/wiki/add_run.png)
 
-This selection will redirect you to analytical run addition panel. At the moment, colims supports PeptideShaker and MaxQuant data. Choose the data type on the left hand side of the first panel of the run storage wizard.
+This selection will redirect you to analytical runs addition panel. At the moment, colims supports PeptideShaker and MaxQuant data. Choose the data type on the left hand side of the first panel of the run storage wizard.
 
 ### Data type selection
 
@@ -74,7 +74,7 @@ This window allows the selection of PeptideShaker files and the used FASTA file.
 
 ![](https://github.com/compomics/colims/wiki/maxquant_file_add.png)
 
-Because a MaxQuant experiment could have different combined folders, the user has to select the relevant one, as well as the mqpar.xml file. The mqpar.xml is an xml file that is used to do the mapping between runs and protein quantification values by using experiment names. For this reason, user should provide experiments tags when setting up the experiment in MaxQuant.
+Because a MaxQuant experiment could have different combined folders, the user has to select the relevant one, as well as the used mqpar.xml file. The mqpar.xml is an xml file used for mapping runs and protein quantification values by using experiment names. For this reason, the user has to provide experiments tags when setting up the experiment in MaxQuant.
 
 To avoid unnecessary growing of the database, storing unidentified spectra and proteins from the contaminants file is optional.
 
@@ -98,11 +98,11 @@ Providing the database name is again important for exporting data. You can choos
 
 #### Label selection
 
-The label selection dialog is shown when importing a SILAC or iCAT MaxQuant experiment. In order to save database space the user is asked to choose label of interest whereas those experiments have many labels. 
+The label selection dialog is shown when importing a SILAC or iCAT MaxQuant experiments. In order to save database space the user is asked to choose the labels of interest whereas those experiments have many labels. 
 
 ![](https://github.com/compomics/colims/wiki/label_selection.png)
 
-Click on the optional header(s) from "available" frame and move it to "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
+Click on the optional header(s) from the "available" frame and move it to the "added" frame. All selected optional quantification values and mandatory ones will be stored in the database.
 
 ## Analytical runs management dialog
 
@@ -118,7 +118,7 @@ Analytical runs can be viewed, updated and deleted.
 
 ## Export
 
-Colims generates mzIdentML files - the HUPO-PSI standard for protein/peptide identifications - for submissions to [ProteomeXchange](http://www.proteomexchange.org/). Another export option of colims is MzTab - a light-weight, easy to parse  tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
+Colims generates [mzIdentML](http://www.psidev.info/mzidentml) files - the HUPO-PSI standard for protein/peptide identifications - for submissions to [ProteomeXchange](http://www.proteomexchange.org/). Another export option of colims is [mzTab](http://www.psidev.info/mztab) - a light-weight, easy to parse tab-delimited file format. It contains minimal information required to evaluate the results of a proteomics experiment.
 
 ### MzIdentML export
 
@@ -152,6 +152,6 @@ The queries panel is accessible by clicking "Queries" tab on the right hand side
 
 ## Tasks
 
-Go to this panel by clicking on the "Tasks" tab on the right hand side of the main page. User can follow the stages of the analytical run addition process. If any error occurs during parsing, the process will be shown on the errors panel and user will be able to modify the search and rerun. Completed processes are shown on the completed panel to inform the user.
+Go to this panel by clicking on the "Tasks" tab on the right hand side of the main page. The stages of the analytical runs addition process are shown in the activity panel. If any errors occurred during parsing, the failed task will be shown in the errors panel and the user can modify the storage task and rerun. Completed processes are shown in the completed panel.
 
 [Go to top of page](#table-of-contents)
