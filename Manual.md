@@ -39,6 +39,18 @@ This dialog enables an admin user to add, update and delete users and their rela
 
 ### Instrument management
 
+![](https://github.com/compomics/colims/wiki/instrument-management-1.png)
+
+This dialog enables the configuration of mass spectrometry instruments. Clicking on the "add" or selecting an existing instrument and clicking on the "edit" button opens the instrument management dialog. 
+
+![](https://github.com/compomics/colims/wiki/instrument-management-2.png)
+
+An instrument is defined by a type, a source, a detector and one or more analyzers. Clicking on "SOURCE" in the left hand panel shows the available and and added sources. If you want to add or edit an existing source, click on the "edit..." button.
+
+![](https://github.com/compomics/colims/wiki/instrument-management-3.png)
+
+
+
 ### Material management
 
 ### Protocol management
