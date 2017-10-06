@@ -2,7 +2,7 @@
 
   * [Introduction](#introduction)
   * [Client module](#client-module)
-  * [Storage queueing module](#distributed-storage-module)
+  * [Storage queuing module](#storage-queuing-module)
   * [Distributed module](#distributed-module)
 
 ## Introduction
@@ -55,7 +55,7 @@ It is highly recommended to change the default admin password once the admin use
 
 ----
 
-## Distributed storage module
+## Storage queuing module
 
 ### Purpose
 [Apache ActiveMQ](http://activemq.apache.org/) is used as an intermediate layer between the client(s) and the storage engine. It contains 3 messaging queues:
