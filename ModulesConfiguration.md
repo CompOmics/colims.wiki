@@ -55,7 +55,7 @@ Run the colims client by double clicking the *.jar* file in the *colims-client-x
   * name: admin
   * password: adminadmin
 
-It is highly recommended to change the default admin password once the admin user is logged in. This can be done in the admin section. See the [Manual](https://github.com/compomics/colims/wiki/Manual) for how to use the client module.
+It is highly recommended to change the default admin password once the admin user is logged in. This can be done in the admin section. See the [Manual](https://github.com/compomics/colims/wiki/Manual) wiki page for how to use the client module.
 
 ----
 
