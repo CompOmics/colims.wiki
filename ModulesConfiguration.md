@@ -2,16 +2,12 @@
 
   * [Introduction](#introduction)
   * [Client module](#client-module)
-  * [Storage queueing module](#storage-queueing-module)
+  * [Storage queueing module](#distributed-storage-module)
   * [Distributed module](#distributed-module)
 
 ## Introduction
 
-Colims x.y.z can be downloaded from the [Downloads](https://github.com/compomics/colims/#downloads) section on the home page. The zipped archive contains 3 folders:
-
-  * `colims-client-x.y.z`: the graphical user interface module
-  * `apache-activemq-5.15.0`: the storage queuing module
-  * `colims-distributed-x.y.z`: the storage engine module
+The colims x.y.z client and distributed modules can be downloaded from the [Downloads](https://github.com/compomics/colims/#downloads) section on the home page.
 
 ----
 
@@ -59,7 +55,7 @@ It is highly recommended to change the default admin password once the admin use
 
 ----
 
-## Storage queueing module
+## Distributed storage module
 
 ### Purpose
 [Apache ActiveMQ](http://activemq.apache.org/) is used as an intermediate layer between the client(s) and the storage engine. It contains 3 messaging queues:
