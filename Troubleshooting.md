@@ -14,4 +14,4 @@ The client module displays error and other messages in a dialog. It also writes 
 
 ## Distributed module
 
-The distributed module writes log files to the `.compomics` directory in the user home directory: `.compomics/colims-distributed.log`
+The distributed module writes log files to the `.compomics` directory in the user home directory: `.compomics/colims-distributed.log`.
