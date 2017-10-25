@@ -28,7 +28,7 @@ Before running the colims client module for the first time, some database relate
 ```
 db.default_schema = colims
 db.url = jdbc:mysql://localhost:3306/colims
-db.driver = com.mysql.jdbc.Driver
+db.driver = org.mariadb.jdbc.Driver
 db.dialect = org.hibernate.dialect.MySQL5Dialect
 db.username = root
 ```
@@ -43,6 +43,22 @@ distributed.jmx.service.url = service:jmx:rmi:///jndi/rmi://localhost:1099/jmxrm
 ```
 
 Adjust these URLs if necessary.
+
+Finally, the experiments and FASTA databases directories have to defined.
+
+```
+#Shared file system properties
+#the path of the experiments directory on the shared file system as mapped on your local machine
+#linux
+experiments.path = /home/user/Experiments
+#windows, please use double backslashes "\\" or a forward slash "/" as path separator
+#experiments.path = C:\\Users\\user\\Experiments
+#the path of the FASTA DB files directory on the shared file system as mapped on your local machine
+#linux
+fastas.path = /home/user/Fastas
+#windows, please use double backslashes "\\" or a forward slash "/" as path separator
+#fastas.path = C:\\Users\\user\\Fastas
+```
 
 ### Running
 
