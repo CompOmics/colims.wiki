@@ -10,7 +10,8 @@
 The colims x.y.z client and distributed modules can be downloaded from the [Downloads](https://github.com/compomics/colims/#downloads) section on the home page.
 
 **IMPORTANT** 
-The experiments and FASTA databases directories need to be accessible by the client(s) as well as the distributed module. When a client submits a storage task to the distributed module, no files are copied, only relative paths are being passed. For example, if the MaxQuant experiments are located on some shared storage server (oursharedstorageserver.com/maxquant/experiments), both the client and the distributed need access to it. On a client, this can be mounted as Z:\\experiments (on a windows machine) and as /media/storage/experiments on the (linux) machine where the distributed module runs. These different mount locations need to specified in the client and distributed property files, as shown below.
+
+The experiments and FASTA databases directories need to be accessible by the client(s) as well as the distributed module. When a client submits a storage task to the distributed module, no files are copied, only relative paths are being passed. For example, if the MaxQuant experiments are located on some shared storage server (oursharedstorageserver.com/maxquant/experiments), both the client and the distributed need access to it. On a client, this can be mounted as Z:\\\experiments (on a windows machine) and as /media/storage/experiments on the (linux) machine where the distributed module runs. These different mount locations need to specified in the client and distributed property files, as shown below.
 
 ----
 
