@@ -139,6 +139,31 @@ The distributed part is responsible for the storage of analytical runs and assoc
 
 Like the client module, the distributed module needs to connect with the database and the storage queueing module. The connection parameters are located in the `colims-distributed.properties` file in the *config* folder. The only difference is that the database password is stored there as well because the distributed module is managed by the administrator. Regular users should not be able to access it directly.
 
+```
+#Connection parameters
+#mysql
+db.default_schema = colims
+db.url = jdbc:mysql://localhost:3306/colims
+db.driver = org.mariadb.jdbc.Driver
+db.dialect = org.hibernate.dialect.MySQL5Dialect
+db.username = root
+db.password = root
+```
+
+```
+#Shared file system properties
+#the path of the experiments directory on the shared file system as mapped on the distributed module's machine
+#linux
+experiments.path = /home/user/Experiments
+#windows, please use double backslashes "\\" or a forward slash "/" as path separator
+#experiments.path = C:\\Users\\user\\Experiments
+#the path of the FASTA DBs directory on the shared file system as mapped on the distributed module's machine
+#linux
+fastas.path = /home/user/Fastas
+#windows, please use double backslashes "\\" or a forward slash "/" as path separator
+#fastas.path = C:\\Users\\user\\Fastas
+```
+
 ### Running
 
 Execute the following command in the `colims-distributed-x.y.z` folder where the *.jar* file is located:
